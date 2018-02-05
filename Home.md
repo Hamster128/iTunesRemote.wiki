@@ -1,4 +1,4 @@
-This how the web app will look like on an iPhone 5S
+This is how the web app will look like on an iPhone 5S
 
 ![](https://farm5.staticflickr.com/4724/28317945599_23d4bcb722_n.jpg)
 ![](https://farm5.staticflickr.com/4673/28317940119_668de0c75a_n.jpg)
