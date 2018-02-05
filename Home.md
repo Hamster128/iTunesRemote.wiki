@@ -12,3 +12,5 @@ and on a TV screen:
 It will show a powered off screen until the windows audio device is present which can be configured in settings.json entry "wait4AudioDevice"
 
 ![](https://farm5.staticflickr.com/4761/28318148949_8392a8dc24_z.jpg)
+
+If you have a Devialet connected to your PC, this app will also detect and show the current volume, mute state and selected source of you Devialet.
