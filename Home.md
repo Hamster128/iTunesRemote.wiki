@@ -10,3 +10,5 @@ and on a TV screen:
 ![](https://farm5.staticflickr.com/4706/40099244281_b98ea33daa_z.jpg)
 
 It will show a powered off screen until the windows audio device is present which can be configured in settings.json entry "wait4AudioDevice"
+
+![](https://farm5.staticflickr.com/4761/28318148949_8392a8dc24_z.jpg)
